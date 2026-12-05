@@ -90,6 +90,23 @@
           "license": "MIT",
           "url": "https://github.com/eyemono-moe/vpm/releases/download/madochat-v0.5.0/moe.eyemono.madochat-0.5.0.zip",
           "zipSHA256": "e73f5e22f7b83fd1da64c0f1e88f730764422d880cc445724346ea65ee1325d3"
+        },
+        "1.0.0": {
+          "name": "moe.eyemono.madochat",
+          "displayName": "madoChat",
+          "version": "1.0.0",
+          "unity": "2022.3",
+          "description": "A window above your VRChat avatar's head, written from the browser over OSC.",
+          "author": {
+            "name": "eyemono"
+          },
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.10.0",
+            "nadena.dev.modular-avatar": ">=1.18.0"
+          },
+          "license": "MIT",
+          "url": "https://github.com/eyemono-moe/vpm/releases/download/madochat-v1.0.0/moe.eyemono.madochat-1.0.0.zip",
+          "zipSHA256": "01ceaf97ebf75ed78f963bfef22804e2e81758ac282cc076c96bb605a637d380"
         }
       }
     }
